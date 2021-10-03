@@ -2,6 +2,8 @@ Welcome to the Vim-inline-cursor-movements-and-searches wiki!
 
 The following wiki is going to contain the commands which were ran in the video with the accompanying timestamps, and the python, and java source code.
 
+Here is the link of the [video]()
+
 # Time stamps of the video
 
 It should be noted that these commands don't need to be pressed together, they can be pressed one after another
