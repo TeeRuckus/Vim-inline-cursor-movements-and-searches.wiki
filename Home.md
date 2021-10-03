@@ -6,20 +6,20 @@ The following wiki is going to contain the commands which were ran in the video 
 
 It should be noted that these commands don't need to be pressed together, they can be pressed one after another
 
-**1:13**: `:syntax on` while in command mode to turn on syntax highlighting 
-**1:47**: `w` to skip a word forwards excluding punctuation to the next word
-**2:05**: `b` to skip a word backwards excluding punctuation to the last word
-**2:28**: `shift + w` to skip a word forwards including punctuation to the next word
-**2:43**: `shift + b` to skip a word backwards including punctuation to the last word
-**2:55**: `e` skip to the last character of the current word
-**3:38**: `f + R` to find the character R, R can be any letter which you want it to be
-**4:25** `t + a` to jump to the letter a, a can be any letter which you want it to be
-**5:25** `;` repeat last search
-**5:47** use cases, and possible command combinations 
-**7:42** using the find and the to command with the delete and the put command
+- **1:13**: `:syntax on` while in command mode to turn on syntax highlighting 
+-**1:47**: `w` to skip a word forwards excluding punctuation to the next word
+-**2:05**: `b` to skip a word backwards excluding punctuation to the last word
+-**2:28**: `shift + w` to skip a word forwards including punctuation to the next word
+-**2:43**: `shift + b` to skip a word backwards including punctuation to the last word
+-**2:55**: `e` skip to the last character of the current word
+-**3:38**: `f + R` to find the character R, R can be any letter which you want it to be
+-**4:25** `t + a` to jump to the letter a, a can be any letter which you want it to be
+-**5:25** `;` repeat last search
+-**5:47** use cases, and possible command combinations 
+-**7:42** using the find and the to command with the delete and the put command
 
 
-# Python Code
+- # Python Code
 ```python
 #Hello everyone, I would like to welcome you all to Ramba Academy.
 #Don’t forget to like and subscribe to the channel, and as always please feel
@@ -33,7 +33,7 @@ def main():
     name = ask_for_name()
 
     #add the name of the person here :)
-    print("te the area of a triangle ", name)
+    print("the the area of a triangle ", name)
     base, height = ask_for_input("the base and height", 2)
 
     area_triangle = calc_triangle(base, height)
@@ -94,9 +94,10 @@ def ask_for_input(inputs_required, times=1):
     return outputs
 
 if __name__ == "__main__":
-    main()```
+    main()
+```
 
-# Java code
+-# Java code
 
 ```java
 import java.util.*;
